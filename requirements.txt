@@ -1,0 +1,9 @@
+tensorflow>=2.15
+tensorflow-datasets
+numpy
+pandas
+scipy
+scikit-learn
+pillow
+streamlit>=1.39
+streamlit-drawable-canvas
